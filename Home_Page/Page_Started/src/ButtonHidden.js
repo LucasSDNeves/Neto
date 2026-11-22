@@ -30,7 +30,7 @@
         // =============================== MÉTODO COM SENHA (Simples) =================================
         // ============================================================================================
 
-        const SENHA_TEMPORARIA_GITHUB = "123456"
+        const SENHA_TEMPORARIA_GITHUB = "KethFagundes"
 
         if (senhaDigitada === SENHA_TEMPORARIA_GITHUB) {
             mensagemErro.textContent = "";

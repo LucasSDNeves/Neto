@@ -252,7 +252,7 @@
     top: 50px;
     left: 10%;
     font-family: var(--font-mono), monospace;
-    color: rgba(255, 255, 255, 0.3);
+    color: var(--text-section-index);
     font-size: 0.75rem;
     letter-spacing: 3px;
     text-transform: uppercase;

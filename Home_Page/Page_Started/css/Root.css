@@ -26,6 +26,7 @@
         --text-primary: #ffffff;
         --text-muted: #aaaaaa;
         --text-dark: #888888;
+        --text-section-index: rgba(255, 255, 255, 0.3);
         /* Links desativados */
 
         /* Accents & Themes (Destaques) */
@@ -57,6 +58,7 @@
         --text-primary: #2d3748;
         --text-muted: #3a4754;
         --text-dark: #7a8b9c;
+        --text-section-index: rgba(45, 55, 72, 0.45);        
 
         --accent: #0099ff;
 
