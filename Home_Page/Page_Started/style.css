@@ -1,11 +1,8 @@
 
 @import url('css/Root.css');
+@import url('css/components/Components.css');
 @import url('css/Scroll-Reveal.css');
-@import url('css/Theme-Selector.css');
-@import url('css/NavBar.css');
-@import url('css/Sections.css');
-@import url('css/Mural.css');
-@import url('css/Footer.css');
+@import url('css/sections/Sections.css');
 
 /* =====-----===== Configs Básicas =====-----===== */
 /* #region */

@@ -255,26 +255,161 @@
     <!-- #endregion -->
 
     <!-- #region Section_02 </main> -->
-        <section class="split-grid-section scroll-reveal">
-            <div class="section-index">02 // APPLICATIONS</div>
-            <div class="split-grid">
-                <div class="grid-box box-side">
-                    <span class="box-tag">// SISTEMA</span>
-                    <h3>Módulos de Interface</h3>
-                    <p>Componentes Isolados e Otimizados para Renderização de Dados em Tempo Real no Dashborad.</p>
+        <section class="archive-section scroll-reveal" id="archive-explorer">
+            <div class="section-index">02 // APPLICATIONS // ARQUIVO CENTRAL</div>
+
+            <div class="archive-header">
+                <span class="box-tag">// SISTEMA DE INDEXAÇÂO TÁTIL</span>
+                <h2 class="archive-giant-title">LSDN'EVES<br><span>ARCHIVES</span></h2>
+            </div>
+
+            <!-- Maleta Executiva Interativa -->
+            <div class="archive-box-wrapper" id="briefcase-wrapper">
+
+                <!-- Tampa Superior Articulada-->
+                <div class="briefcase-lid" id="briefcase-lid" title="Clique para destravar e abrir">
+                    <div class="briefcase-handle"></div>
+                    <div class="briefcase-lid-surface">
+                        <div class="briefcase-clasp clasp-left"></div>
+                        <div class="briefcase-clasp clasp-right"></div>
+                        <div class="briefcase-badge">
+                            <span class="badge-code">MALETA DE ARQUIVOS // SETOR 02</span>
+                            <strong>CLIQUE PARA DESTRAVAR E ABRIR</strong>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="grid-box box-center">
-                    <span class="box-tag">// NÚCLEO</span>
-                    <h2>PRODUÇÃO ATUAL DE CÓDIGO DO PROJETO</h2>
-                    <p>O desenvolvimento da arquitetura segue o padrão minimalista de alte perfoma.</p>
-                    <a href="#" class="link-arrow">Ver documento +</a>
+                <!-- Interior da Maleta (Pastas) -->
+                <div class="briefcase-interior">
+                    <div class="archive-stack" id="archive-stack"></div>
                 </div>
 
-                <div class="grid-box box-side">
-                    <span class="box-tag">// DESIGN</span>
-                    <h3>Identidade Mono</h3>
-                    <p>Uso de tipografia industrial para a exibição de logs, índices e métricas de sistema.</p>
+                <!-- Base Inferior da Maleta -->
+                <div class="archive-drawer-front briefcase-base">
+                    <div class="briefcase-strap strap-left" aria-hidden="true"></div>
+                    <div class="briefcase-strap strap-right" aria-hidden="true"></div>
+
+                    <div class="drawer-label">SECRET ARCHIVES // INDEX_02</div>
+                    <button type="button" class="btn-close-briefcase" id="btn-close-briefcase" title="Fechar Maleta">
+                        ▲ FECHAR MALETA
+                    </button>
+                </div>
+            
+            </div>
+
+            <!-- Palco / Mesa 3D -->
+            <div class="folder-stage-backdrop" id="dolder-stage">
+                <div class="stage-instruction" id="stage-instruction">
+                    [ CLIQUE EM ABRIR PARA VER O CONTEÚDO OU VERSO PARA GIRAR ]
+                </div>
+
+                <div class="folder-3d-container" id="folder-3d">
+
+                    <!-- Lado Direito (Base + Folhas + Clipes) -->
+                    <div class="folder-right-base">
+                        <div class="folder-base-brand" arial-hidden="true">LSDN</div>
+
+                        <div class="paperclip paperclip-main" id="paperclip-main"></div>
+                        <div class="paperclip paperclip-small" id="paperclip-small"></div>
+
+                        <div class="sheets-stack" id="sheets-stack"></div>
+
+                        <div class="sheets-controls">
+                            <button type="button" class="sheet-nav-btn" id="btn-prev-sheet">← VOLTAR</button>
+                            <span class="sheet-counter" id="sheet-counter">FOLHA 1 / 3</span>
+                            <button type="button" class="sheet-nav-btn" id="btn-next-sheet">VIRAR →</button>
+                            <button type="button" class="sheet-nav-btn btn-flip-back" id="btn-flip-back"
+                                title="Ver contracapa com anexo">VERSO ↻</button>
+                        </div>
+                    </div>
+
+                    <!-- Contracapa Externa (Polaroid) -->
+                    <div class="folder-outer-back">
+                        <div class="polaroid-attachment" id="polaroid-trigger" title="Clique para ampliar">
+                            <div class="polaroid-clip" id="polaroid-clip"></div>
+                            <div class="polaroid-frame">
+                                <div class="polaroid-photo-box">
+                                    <img id="polaroid-img" src="" att="Registro fotográfico">
+                                    <div class="polaroid-grain"></div>
+                                </div>
+                                <span class="polaroid-caption" id="polaroid-caption">REGISTRO #01</span>
+                                <div class="polaroid-stamp" id="polaroid-stamp">VERIFICADO</div>
+                            </div>
+                        </div>
+
+                        <div class="cover-bottom-controls">
+                            <button type="button" class="sheet-nav-btn" id="btn-flip-to-front">↺ FRENT</button>
+                            <button type="button" class="sheet-nav-btn btn-flip-back" id="btn-reopen-front">ABRIR PASTA
+                                ↗</button>
+                        </div>
+                    </div>
+
+                    <!-- Capa Articulada -->
+                    <div class="folder-flap" id="folder-flap">
+                        
+                        <!-- Frente da Capa -->
+                        <div class="folder-front-face">
+                            <div class="folder-cover-tab" id="cover-tap-label">001 // 2026</div>
+                            <div class="folder-cover-content">
+                                <span class="cover-serial" id="cover-serial">REF-001</span>
+                                <h4 id="cover-title">NOME DA PASTA</h4>
+                                <p class="cover-sub">DOSSIê DE REGISTRO INTERNO</p>
+                            </div>
+
+                            <div class="front-bottom-controls">
+                                <button type="button" class="sheet-nav-btn" id="btn-front-flip-back">VERSO ↻</button>
+                                <button type="button" class="sheet-nav-btn btn-flip-back" id="btn-front-open-alt">ABRIR
+                                    ↗</button>
+                            </div>
+                        </div>
+
+                        <!-- Verso Interno da Capa -->
+                        <div class="folder-back-inner-face">
+                            <div class="stationery-items" aria-hidden="true">
+                                <div class="desk-pencil" title="Lápis HB"></div>
+                                <div class="desk-pen" title="Caneta Técnica"></div>
+                            </div>
+
+                            <div class="inner-pocket">
+                                <span class="pocket-label">// NOTAS DE ANEXO</span>
+                                <p id="inner-left-notes">
+                                    Registro verificado pelo núcleo do sistema. Manter documentação arquivada na caixa
+                                    principal após leitura.
+                                </p>
+                                <a href="#" id="inner-barcode-link" class="inner-barcode" target="_blank"
+                                    rel="noopener noreferrer" title="Acessar destino do arquivo">
+                                    <span class="barcode-bars" id="barcode-bars"></span>
+                                    <span class="barcode-serial-text" id="barcode-serial-text">001-AX-2026</span>
+                                </a>
+                            </div>
+
+                            <button type="button" class="corner-trigger corner-close" id="btn-corner-close"
+                                title="Fechar capa da pasta">
+                                <span class="corner-hint">↙ FECHAR</span>
+                            </button>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+
+            <!-- Aba Inferior Fixa para Guardar a Pasta -->
+            <button type="button" class="bottom-save-dock" id="btn-bottom-save" title="Guardar pasta no arquivo (ESC)">
+                <span>▼ GUARDAR PASTA [ESC]</span>
+            </button>
+
+            <!-- LightBox / Zoom da Polaroid -->
+            <div class="polaroid-lightbox" id="polaroid-lightbox">
+                <div class="lightbox-card">
+                    <button type="button" class="lightbox-close" id="btn-close-lightbox">X FECHAR ZOOM</button>
+                    <div class="polaroid-frame lightbox-frame">
+                        <div class="polaroid-photo-box lightbox-photo-box">
+                            <img id="lightbox-img" src="" alt="Zoom Polaroid">
+                            <div class="polaroid-grain"></div>
+                        </div>
+                        <span class="polaroid-caption" id="lightbox-caption"></span>
+                        <div class="polaroid-stamp" id="lightbox-stamp"></div>
+                    </div>
                 </div>
             </div>
         </section>

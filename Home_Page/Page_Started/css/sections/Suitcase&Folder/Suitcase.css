@@ -1,0 +1,715 @@
+
+:root {
+    --bg-main: #0a0b0d;
+    --accent: #00ffcc;
+    --border-low: rgba(255, 255, 255, 0.12);
+    --border-high: rgba(255, 255, 255, 0.35);
+    --text-primary: #f0f0f0;
+    --font-heading: 'Black Ops One';
+    --font-mono: 'Space Mono';
+}
+
+/* =====-----===== Seção Principal-Central =====-----===== */
+/* #region */
+
+/* Estrutura Seção e Título Gigante */
+.archive-section {
+    position: relative;
+    padding: 140px 10% 130px 10%;
+    min-height: 100vh;
+    border: 1px solid var(--border-low) !important;
+    overflow: hidden;
+    background-color: #16171a !important;
+    background-image: 
+        radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 0),
+        radial-gradient(rgba(0, 0, 0, 0.35) 1px, transparent 0),
+        radial-gradient(circle at 50% 42%, #1e2024 0%, #101114 75%) !important;
+    background-size: 8px 8px, 5px 5px, 100% 100% !important;
+    background-position: 0 0, 3px 3px, center !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-section .section-index {
+    color: rgba(255, 255, 255, 0.16) !important;
+    transition: color 0.4s ease;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-section:hover .section-index {
+    color: rgba(255, 255, 255, 0.32) !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-header {
+    text-align: center;
+    margin-bottom: -40px;
+    position: relative;
+    z-index: 1;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-header .box-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    color: rgba(212, 175, 55, 0.35) !important;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    transition: color 0.4s ease, text-shadow 0.4s ease;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-section:hover .archive-header .box-tag {
+    color: rgba(212, 175, 55, 0.65) !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-giant-title {
+    position: relative;
+    font-family: var(--font-heading), system-ui;
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    line-height: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    user-select: none;
+    color: #2c3036 !important;
+    background: none;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    -webkit-mask-image:
+        radial-gradient(rgba(0, 0, 0, 0.8) 1px, rgba(0, 0, 0, 1) 1px),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 1) 100%);
+    mask-image: 
+        radial-gradient(rgba(0, 0, 0, 0.8) 1px, rgba(0, 0, 0, 1) 1px),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 1) 100%);
+    -webkit-mask-size: 4px 4px, 100% 100%;
+    mask-size: 4px 4px, 100% 100%;
+    text-shadow: 
+        0px 2px 1px rgba(255, 255, 255, 0.15),
+        0px -2px 2px rgba(0, 0, 0, 0.98) !important;
+    opacity: 1 !important;
+    transition: color 0.4s ease, text-shadow 0.4s ease;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-giant-title span {
+    display: block;
+    font-size: 0.85em;
+    color: #26292f !important;
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    text-shadow:
+        0px 2px 1px rgba(255, 255, 255, 0.13),
+        0px -2px 2px rgba(0, 0, 0, 0.98) !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-section:hover .archive-giant-title,
+.archive-section:has(.is-briefcase-open) .archive-giant-title {
+    color: #353a42 !important;
+    text-shadow: 
+        0px 2px 2px rgba(240, 201, 107, 0.25),
+        0px -2px 3px rgba(0, 0, 0, 1) !important;
+
+    border: 0px solid #ff0090;
+}
+
+/* Maleta Executiva (Tampa, Alça, Travas, Amarras e Base)*/
+.archive-box-wrapper {
+    position: relative;
+    max-width: 780px;
+    margin: 58px auto 0 auto;
+    padding-top: 35px;
+    z-index: 2;
+    perspective: 1400px;
+
+    border: 0px solid #ff0090;
+}
+
+/* Interior da Maleta */
+.briefcase-interior {
+    position: relative;
+    background: #070709 !important;
+    border: 2px solid rgba(184, 137, 59, 0.2) !important;
+    border-bottom: none !important;
+    border-radius: 14px 14px 0 0;
+    padding: 36px 20px 10px 20px;
+    box-shadow: inset 0 25px 50px rgba(0, 0, 0, 1) !important;
+    max-height: 110px;
+    overflow: hidden;
+    transition: max-height 0.75s cubic-bezier(0.22, 1, 0.36, 1), padding 0.6s ease;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-box-wrapper.is-briefcase-open .briefcase-interior {
+    max-height: 600px;
+    overflow: visible;
+    padding-top: 44px;
+
+    border: 0px solid #ff0090;
+}
+
+/* Tampa Superior */
+.briefcase-lid {
+    position: absolute;
+    top: 8px;
+    left: -1%;
+    width: 102%;
+    height: 165px;
+    z-index: 60;
+    transform-origin: top center;
+    transform-style: preserve-3d;
+    cursor: pointer;
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease 0.35s;
+    
+    border: 0px solid #ff0090;
+}
+
+.archive-box-wrapper.is-briefcase-open .briefcase-lid {
+    transform: rotateX(105deg) translateY(-20px);
+    opacity: 0;
+    pointer-events: none;
+
+    border: 0px solid #ff0090;
+}
+
+/* Alça Superior */
+.briefcase-handle {
+    position: absolute;
+    top: -32px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 164px;
+    height: 32px;
+    background: transparent !important;
+    border: 7px solid #0d0e11 !important;
+    border-bottom: none !important;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -1px 0 rgba(184, 137, 59, 0.28), inset 0 1px 0 rgba(184, 137, 59, 0.22) !important;
+    pointer-events: none;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-handle::before,
+.briefcase-handle::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    width: 18px;
+    height: 10px;
+    background: #3d2e14 !important;
+    border: 1px solid #1f170a !important;
+    border-radius: 3px 3px 0 0;
+    box-shadow: none !important;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-handle::before {
+    left: -12px;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-handle::after {
+    right: -12px;
+
+    border: 0px solid #ff0090;
+}
+
+/* Superfície da Tampa e Base */
+.briefcase-lid-surface,
+.archive-drawer-front.briefcase-base {
+    background-color: #0b0c0e !important;
+    background-image: 
+        radial-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 0),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.65) 100%) !important;
+    background-size: 5px 5px, 100% 100% !important;
+    border: 1px solid rgba(184, 137, 59, 0.24) !important;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.98), inset 0 0 35px rgba(0, 0, 0, 0.9) !important;
+    transition: border-color 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease !important;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-lid-surface {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 14px 14px 6px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-lid-surface::before {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border: 1px dashed rgba(212, 175, 55, 0.35) !important;
+    border-radius: 9px 9px 4px 4px;
+    pointer-events: none;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-lid:hover .briefcase-lid-surface  {
+    background-color: #111216 !important;
+    border-color: rgba(226, 184, 102, 0.65) !important;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.98), 0 0 25px rgba(212, 175, 55, 0.14) !important;
+
+    border: 0px solid #ff0090;
+}
+
+/* Travas / Fechos */
+.briefcase-clasp {
+    position: absolute;
+    bottom: -14px;
+    width: 34px;
+    height: 44px;
+    background: linear-gradient(180deg, #6e5220 0%, #3b2b0f 100%) !important;
+    border: 1px solid #1f1607 !important;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.95) !important;
+    transition: transform 0.3s ease;
+    z-index: 5;
+
+    border: 0px solid #ff0090;
+}
+
+.clasp-left {
+    left: 16%;
+
+    border: 0px solid #ff0090;
+}
+
+.clasp-right {
+    right: 16%;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-clasp::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #473413 !important;
+    border: 1.5px solid #1a1205 !important;
+    box-shadow: none !important;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-clasp::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 3px;
+    height: 10px;
+    background-color: #14110c;
+    border-radius: 2px;
+    box-shadow: 0 0 2px rgba(255, 230, 150, 0.4);
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-lid:hover .briefcase-clasp {
+    transform: translateY(-4px);
+    background: linear-gradient(180deg, #b8893b 0%, #6e5220 100%) !important;
+
+    border: 0px solid #ff0090;
+}
+
+/* Amarras / Cintas de Couro */
+.briefcase-strap {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 30px;
+    background: #08080a !important;
+    border-left: 1px solid rgba(184, 137, 59, 0.16) !important;
+    border-right: 1px solid rgba(184, 137, 59, 0.16) !important;
+    box-shadow: none !important;
+    pointer-events: none;
+    z-index: 1;
+
+    border: 0px solid #ff0090;
+}
+
+.strap-left {
+    left: calc(16% + 2px);
+
+    border: 0px solid #ff0090;
+}
+
+.strap-right {
+    right: calc(16% + 2px);
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-strap::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 12px;
+    left: 4px;
+    right: 4px;
+    border-left: 1px dashed rgba(184, 137, 59, 0.14) !important;
+    border-right: 1px dashed rgba(184, 137, 59, 0.14) !important;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-strap::after {
+    content: '';
+    position: absolute;
+    top: 42px;
+    left: -3px;
+    right: -3px;
+    height: 12px;
+    background: linear-gradient(180deg, #6e5220 0%, #3b2b0f 100%) !important;
+    border: 1px solid #1f1607 !important;
+    border-radius: 2px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.95) !important;
+
+    border: 0px solid #ff0090;
+}
+
+/* Placa Central da Tampa */
+.briefcase-badge {
+    text-align: center;
+    background: rgba(5, 5, 7, 0.9) !important;
+    border: 1px solid rgba(184, 137, 59, 0.25) !important;
+    padding: 12px 26px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    box-shadow: none !important;
+
+    border: 0px solid #ff0090;
+}
+
+.badge-code {
+    font-size: 0.65rem;
+    color: rgba(212, 175, 55, 0.7) !important;
+    letter-spacing: 2px;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-badge strong {
+    font-size: 0.8rem;
+    color: rgba(240, 240, 240, 0.65) !important;
+    letter-spacing: 1.5px;
+
+    border: 0px solid #ff0090;
+}
+
+.briefcase-lid:hover .briefcase-badge strong {
+    color: #ffffff !important;
+
+    border: 0px solid #ff0090;
+}
+
+/* Base Inferior da Maleta */
+.archive-drawer-front.briefcase-base {
+    position: relative;
+    z-index: 50;
+    width: 102%;
+    margin-left: -1%;
+    height: 220px;
+    margin-top: 0;
+    border-top: 1px solid rgba(184, 137, 59, 0.35) !important;
+    border-radius: 0 0 16px 16px;
+    clip-path: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-drawer-front.briefcase-base:before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.25) !important;
+    border-radius: 0 0 10px 10px;
+    pointer-events: none;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-drawer-front.briefcase-base::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background: 
+        linear-gradient(90deg, #b8893b 0%, #b8893b 42px, transparent 42px, transparent calc(100% - 42px),
+        #b8893b calc(100% - 42px), #b8893b 100%);
+    border-radius: 0 0 14px 14px;
+    pointer-events: none;
+
+    border: 0px solid #ff0090;
+}
+
+.drawer-label {
+    background: #14120e !important;
+    color: rgba(212, 175, 55, 0.75) !important;
+    border: 1px solid rgba(184, 137, 59, 0.3) !important;
+    font-family: var(--font-mono), monospace;
+    font-size: 0.76rem;
+    font-weight: 900;
+    padding: 7px 24px;
+    letter-spacing: 2.5px;
+    border-radius: 3px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.9) !important;
+    position: relative;
+    z-index: 2;
+
+    border: 0px solid #ff0090;
+}
+
+.btn-close-briefcase {
+    display: none;
+    position: relative;
+    z-index: 2;
+    background: rgba(212, 175, 55, 0.12);
+    color: #f0c96b;
+    border: 1px solid rgba(212, 175, 55, 0.45) !important;
+    font-family: var(--font-mono), monospace;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 3px;
+    cursor: pointer;
+    letter-spacing: 1.5px;
+    transition: 0.2s;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-box-wrapper.is-briefcase-open .btn-close-briefcase {
+    display: inline-block;
+
+    border: 0px solid #ff0090;
+}
+
+.btn-close-briefcase:hover {
+    background: #d4af37;
+    color: #08080a;
+    border-color: #f5d77f !important;
+
+    border: 0px solid #ff0090;
+}
+
+/* Pilha de Pastas de Dentro da Maleta */
+.archive-stack {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(35px) scale(0.96);
+    pointer-events: none;
+    transition: opacity 0.45s ease 0.2s, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-box-wrapper.is-briefcase-open .archive-stack {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item {
+    position: relative;
+    height: 150px;
+    margin-top: -115px;
+    background: linear-gradient(180deg, #f5efe0 0%, #e6dcc3 65%, #cfc3a6 100%);
+    /* border: 1px solid #aba086 !important; */
+    border-radius: 5px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 -4px 12px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: 
+        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.22s ease, border-color 0.22s ease, opacity 0.22s ease;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item:first-child {
+    margin-top: 0;
+
+    border: 0px solid #ff0090;
+}
+.archive-folder-item:last-child {
+    height: 150px;
+    box-shadow: 
+        inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 12px 28px rgba(0, 0, 0, 0.75);
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item::after {
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: 12px;
+    right: 12px;
+    height: 1px;
+    background: rgba(0, 0, 0, 0.1);
+    pointer-events: none;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.is-pulled-out {
+    opacity: 0.2;
+    transform: translateY(-45px) !important;
+
+    border: 0px solid #ff0090;
+}
+
+.folder-tab {
+    position: absolute;
+    top: -22px;
+    height: 23px;
+    min-width: 195px;
+    max-width: 260px;
+    padding: 3px 18px 2px 16px;
+    background: 
+        linear-gradient(180deg, #faf5e8 0%, #f2ebd9 100%);
+    border: 1px solid #aba086 !important;
+    border-bottom: none !important;
+    clip-path: polygon(10px 0%, calc(100% - 10px) 0%, 100% 100%, 0% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--font-mono), monospace;
+    font-size: 0.66rem;
+    font-weight: bold;
+    color: #2b2722;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    border: 0px solid #ff0090;
+}
+
+/* Variações de Cores das Pastas na Pilha */
+.archive-folder-item.dark-folder {
+    background: 
+        linear-gradient(180deg, #2c2d31 0%, #191a1d 100%);
+    border-color: #43444a !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.dark-folder .folder-tab {
+    background:
+        linear-gradient(180deg, #333439 0%, #232325 100%);
+    border-color: #43444a !important;
+    color: #e6e6e6;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-blue {
+    background: 
+        linear-gradient(180deg, #356a8c 0%, #1f4259 100%);
+    border-color: #4c88b0 !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-blue .folder-tab {
+    background: 
+        linear-gradient(180deg, #3d779c 0%, #2b5876 100%);
+    border-color: #4c88b0 !important;
+    color: #eef7fc;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-red {
+    background: 
+        linear-gradient(180deg, #8f3535 0%, #5e2020 100%);
+    border-color: #b04a4a !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-red .folder-tab {
+    background: 
+        linear-gradient(180deg, #9c3b3b 0%, #7c2d2d 100%);
+    border-color: #b04a4a !important;
+    color: #fdf0f0;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-ochre {
+    background: 
+        linear-gradient(180deg, #d9aa52 0%, #ad7f30 100%);
+    border-color: #e6bc6c !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-ochre .folder-tab {
+    background: 
+        linear-gradient(180deg, #e0b35e 0%, #c99a45 100%);
+    border-color: #e6bc6c !important;
+    color: #1f180b;
+
+    border: 0px solid #ff0090;
+}
+
+/* Hover das Pastas da Pilha */
+.archive-folder-item:hover {
+    transform: translateY(-24px);
+    border-color: var(--accent) !important;
+    box-shadow: 0 -8px 22px rgba(0, 0, 0, 0.85), 0 0 14px rgba(0, 255, 204, 0.28);
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item:hover .folder-tab {
+    border-color: var(--accent) !important;
+    color: var(--accent);
+    background: #141619;
+
+    border: 0px solid #ff0090;
+}
+/* #endregion */

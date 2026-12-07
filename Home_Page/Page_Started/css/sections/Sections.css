@@ -1,0 +1,8 @@
+
+@import url('../sections/Hero_Principal.css');
+@import url('../sections/Stats.css');
+@import url('../sections/Mural.css');
+
+/* Maleta e Pastas */
+@import url('../sections/Suitcase&Folder/Suitcase.css');
+@import url('../sections/Suitcase&Folder/Folder.css');
