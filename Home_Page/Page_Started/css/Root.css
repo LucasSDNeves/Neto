@@ -66,7 +66,7 @@
         --border-medium: #1a1a1a;
         --border-high: #000000;
 
-        --bg-image: url('../Img/SatoruGojo.jpg');
+        --bg-image: url('/Home_Page/Page_Started/Img/SatoruGojo.jpg');
     }
 
     body[data-theme="azul"] .hero-content h1 {
@@ -100,7 +100,7 @@
     body[data-theme="vermelho"] {
         --accent: #8c0000;
 
-        --bg-image: url('../Img/HTTYD.jpg');
+        --bg-image: url('/Home_Page/Page_Started/Img/HTTYD.jpg');
     }
 
     /* #endregion */
@@ -109,7 +109,7 @@
     body[data-theme="roxo"] {
         --accent: #330072;
 
-        --bg-image: url('../Img/TonyStark.jpg');
+        --bg-image: url('/Home_Page/Page_Started/Img/TonyStark.jpg');
     }
 
     /* #endregion */
