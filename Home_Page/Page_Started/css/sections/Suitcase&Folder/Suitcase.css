@@ -15,7 +15,7 @@
 /* Estrutura Seção e Título Gigante */
 .archive-section {
     position: relative;
-    padding: 140px 10% 130px 10%;
+    padding: 80px 10% 130px 10%;
     min-height: 100vh;
     border: 1px solid var(--border-low) !important;
     overflow: hidden;
@@ -623,75 +623,6 @@
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-
-    border: 0px solid #ff0090;
-}
-
-/* Variações de Cores das Pastas na Pilha */
-.archive-folder-item.dark-folder {
-    background: 
-        linear-gradient(180deg, #2c2d31 0%, #191a1d 100%);
-    border-color: #43444a !important;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.dark-folder .folder-tab {
-    background:
-        linear-gradient(180deg, #333439 0%, #232325 100%);
-    border-color: #43444a !important;
-    color: #e6e6e6;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.color-blue {
-    background: 
-        linear-gradient(180deg, #356a8c 0%, #1f4259 100%);
-    border-color: #4c88b0 !important;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.color-blue .folder-tab {
-    background: 
-        linear-gradient(180deg, #3d779c 0%, #2b5876 100%);
-    border-color: #4c88b0 !important;
-    color: #eef7fc;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.color-red {
-    background: 
-        linear-gradient(180deg, #8f3535 0%, #5e2020 100%);
-    border-color: #b04a4a !important;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.color-red .folder-tab {
-    background: 
-        linear-gradient(180deg, #9c3b3b 0%, #7c2d2d 100%);
-    border-color: #b04a4a !important;
-    color: #fdf0f0;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.color-ochre {
-    background: 
-        linear-gradient(180deg, #d9aa52 0%, #ad7f30 100%);
-    border-color: #e6bc6c !important;
-
-    border: 0px solid #ff0090;
-}
-
-.archive-folder-item.color-ochre .folder-tab {
-    background: 
-        linear-gradient(180deg, #e0b35e 0%, #c99a45 100%);
-    border-color: #e6bc6c !important;
-    color: #1f180b;
 
     border: 0px solid #ff0090;
 }

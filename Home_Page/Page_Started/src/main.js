@@ -12,3 +12,10 @@ import './ChooseTheme.js'; // Sem Export
 
 import './ButtonHidden.js'; // Sem Export
 // #endregion
+
+// #region Maleta&Pasta
+// import { SuitcaseFolder } from './SuitcaseFolder/SuitcaseFolder.js' // Com Export
+// SuitcaseFolder();
+
+import '../src/SuitcaseFolder/SuitcaseFolder.js';
+// #endregion
