@@ -94,6 +94,8 @@
         0px -2px 2px rgba(0, 0, 0, 0.98) !important;
     opacity: 1 !important;
     transition: color 0.4s ease, text-shadow 0.4s ease;
+    -webkit-text-stroke: 1.5px #d4af37;
+    paint-order: stroke fill;
 
     border: 0px solid #ff0090;
 }
@@ -108,6 +110,7 @@
     text-shadow:
         0px 2px 1px rgba(255, 255, 255, 0.13),
         0px -2px 2px rgba(0, 0, 0, 0.98) !important;
+    -webkit-text-stroke: gray;
 
     border: 0px solid #ff0090;
 }
@@ -115,6 +118,7 @@
 .archive-section:hover .archive-giant-title,
 .archive-section:has(.is-briefcase-open) .archive-giant-title {
     color: #353a42 !important;
+    -webkit-text-stroke: 1.5px rgba(240, 201, 107, 0.85);
     text-shadow: 
         0px 2px 2px rgba(240, 201, 107, 0.25),
         0px -2px 3px rgba(0, 0, 0, 1) !important;
@@ -440,6 +444,8 @@
     margin-left: -1%;
     height: 220px;
     margin-top: 0;
+    transform: rotateX(-16deg);
+    transform-origin: top center;
     border-top: 1px solid rgba(184, 137, 59, 0.35) !important;
     border-radius: 0 0 16px 16px;
     clip-path: none;
