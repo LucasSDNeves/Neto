@@ -1,0 +1,19 @@
+
+/* Suitcase */
+/* Variações de Cores das Pastas na Pilha */
+
+/* Roxo */
+.archive-folder-item.color-purple {
+    background: linear-gradient(180deg, #5e358c 0%, #371d54 100%);
+    border-color: #7e4eb5 !important;
+
+    border: 0px solid #ff0090;
+}
+
+.archive-folder-item.color-purple .folder-tab {
+    background: linear-gradient(180deg, #6d40a1 0%, #4b2873 100%);
+    border-color: #7e4eb5 !important;
+    color: #f3e8ff;
+
+    border: 0px solid #ff0090;
+}

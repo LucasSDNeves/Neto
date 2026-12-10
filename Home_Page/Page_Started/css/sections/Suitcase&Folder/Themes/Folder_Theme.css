@@ -1,0 +1,50 @@
+
+/* Folder.css */
+
+/* Tema de Cor da Pasta Aberta */
+/* Roxo */
+.folder-3d-container.theme-purple .folder-front-face,
+.folder-3d-container.theme-purple .folder-cover-tab {
+    background: #4b2873;
+    border-color: #7e4eb5 !important;
+    color: #ffffff;
+
+    border-color: 0px solid #ff0090;
+}
+
+.folder-3d-container.theme-purple .folder-cover-content {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.35) !important;
+
+    border-color: 0px solid #ff0090;
+}
+
+.folder-3d-container.theme-purple .folder-back-inner-face {
+    background-color: #3d205e;
+    border-color: #7e4eb5 !important;
+}
+
+.folder-3d-container.theme-purple .inner-pocket {
+    background-color: #2d1647;
+    border-color: #7e4eb5 !important;
+    color: #ead6ff;
+
+    border-color: 0px solid #ff0090;
+}
+
+.folder-3d-container.theme-purple .folder-right-base,
+.folder-3d-container.theme-purple .folder-outer-back {
+    background-color: #341b52;
+    border-color: #7e4eb5 !important;
+
+    border-color: 0px solid #ff0090;
+}
+
+.folder-3d-container.theme-purple .sheet-counter {
+    color: #dfc2ff;
+}
+
+.folder-3d.container.theme-purple .folder-base-brand {
+    color: rgba(255, 255, 255, 0.22);
+    border-right-color: rgba(255, 255, 255, 0.18) !important;
+}

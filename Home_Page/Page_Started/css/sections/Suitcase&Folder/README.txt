@@ -1,15 +1,22 @@
-/Cores Disponíveis { Folder-Themes.css }
+/ =====-----===== Cores Disponíveis { Folder-Themes.css } =====-----=====
 
 |Cor	                 |colorClass (Pilha na Maleta)	    |themeClass (Pasta 3D na Mesa)
 |Bege / Kraft (Padrão)	 |"" (deixe vazio)	                |"" (deixe vazio ou omita)
-|Preto / Grafite	     |"dark-folder"	                    |"theme-dark"
-|Azul Petróleo	         |"color-blue"	                    |"theme-blue"
-|Vermelho Vinho	         |"color-red"	                    |"theme-red"
-|Ocre / Dourado	         |"color-ochre"	                    |"theme-ochre"
+|Roxo       	         |"color-purple"	                |"theme-purple"
 
 =============================================================================================================
 
-/Js
+/ =====-----===== clipsColors { ArchivesData } =====-----=====
+export const clipColors = [
+    { outer: '#5d0079', inner: '#b100e7' }
+    
+    // Adicione novas opções aqui seguindo o mesmo formato:
+    { outer: '#00b894', inner: '#00ffcc' }  // Verde Neon
+];
+
+=============================================================================================================
+
+/ =====-----===== Js =====-----=====
 
 {
     // --- IDENTIFICAÇÃO DA PASTA ---
@@ -53,23 +60,10 @@
         }
     ]
 }
-=============================================================================================================
-
-/clipsColors { ArchivesData }
-export const clipColors = [
-    { outer: '#b8893b', inner: '#e2b866' }, // Dourado
-    { outer: '#2b7a78', inner: '#3aafa9' }, // Verde Água
-    { outer: '#a83232', inner: '#d9534f' }, // Vermelho
-    { outer: '#3b5998', inner: '#6d84b4' }, // Azul
-    { outer: '#7b4397', inner: '#a463bf' }, // Roxo
-    { outer: '#c96226', inner: '#eb894b' }, // Laranja
-    // Adicione novas opções aqui seguindo o mesmo formato:
-    { outer: '#00b894', inner: '#00ffcc' }  // Verde Neon
-];
 
 =============================================================================================================
 
-/Folder-Themes.css
+/ =====-----===== Suitcase-Theme.css =====-----=====
 
 /* =========================================================
    TEMA ROXO (Exemplo para colorClass: "color-purple" e themeClass: "theme-purple")
@@ -94,10 +88,11 @@ export const clipColors = [
     color: #f3e8ff;
 }
 
+/ =====-----===== Folder-Theme.css =====-----=====
 
 /* --- ETAPA B: APARÊNCIA NA MESA 3D (QUANDO PUXADA) --- */
 
-/* 3. Capa da frente + Aba vertical da borda direita */
+/* 1. Capa da frente + Aba vertical da borda direita */
 .folder-3d-container.theme-purple .folder-front-face,
 .folder-3d-container.theme-purple .folder-cover-tab {
     background-color: #4b2873;        /* Tom 2 (Principal) */
@@ -105,38 +100,38 @@ export const clipColors = [
     color: #ffffff;                   /* Cor dos textos da capa e da aba */
 }
 
-/* 4. Caixa tracejada no centro da capa */
+/* 2. Caixa tracejada no centro da capa */
 .folder-3d-container.theme-purple .folder-cover-content {
     color: #ffffff;                                      /* Cor do título central */
     border-color: rgba(255, 255, 255, 0.35) !important;  /* Linha pontilhada semi-transparente */
 }
 
-/* 5. Lado de dentro da capa (lado esquerdo quando a pasta abre) */
+/* 3. Lado de dentro da capa (lado esquerdo quando a pasta abre) */
 .folder-3d-container.theme-purple .folder-back-inner-face {
     background-color: #3d205e;        /* Tom 3 (Médio Escuro - sombra interna) */
     border-color: #7e4eb5 !important; /* Tom 1 (Borda) */
 }
 
-/* 6. Bolso interno (metade inferior esquerda, onde fica o código de barras) */
+/* 4. Bolso interno (metade inferior esquerda, onde fica o código de barras) */
 .folder-3d-container.theme-purple .inner-pocket {
     background-color: #2d1647;        /* Tom 4 (Bem Escuro - profundidade do bolso) */
     border-color: #7e4eb5 !important; /* Linha superior do bolso */
     color: #ead6ff;                   /* Pinta o texto das notas E as barras do código de barras */
 }
 
-/* 7. Base direita (onde ficam as folhas) + Contracapa (onde fica a Polaroid) */
+/* 5. Base direita (onde ficam as folhas) + Contracapa (onde fica a Polaroid) */
 .folder-3d-container.theme-purple .folder-right-base,
 .folder-3d-container.theme-purple .folder-outer-back {
     background-color: #341b52;        /* Tom 3 (Médio Escuro) */
     border-color: #7e4eb5 !important; /* Tom 1 (Borda) */
 }
 
-/* 8. Texto "FOLHA 1 / 3" na barra inferior direita */
+/* 6. Texto "FOLHA 1 / 3" na barra inferior direita */
 .folder-3d-container.theme-purple .sheet-counter {
     color: #dfc2ff;                   /* Precisa contrastar bem com o fundo da base direita */
 }
 
-/* 9. Marca d'água gigante "LSDN" no canto superior direito da base */
+/* 7. Marca d'água gigante "LSDN" no canto superior direito da base */
 .folder-3d-container.theme-purple .folder-base-brand {
     /* Use rgba(255,255,255, 0.22) em pastas escuras, ou rgba(0,0,0, 0.22) em pastas claras */
     color: rgba(255, 255, 255, 0.22);

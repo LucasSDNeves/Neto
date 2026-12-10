@@ -1,6 +1,6 @@
 
 export const clipColors = [
-    { outer: '', inner: '' }
+    { outer: '#5d0079', inner: '#b100e7' }
 ];
 
 export const archivesData = [
@@ -9,14 +9,15 @@ export const archivesData = [
         name: "",
         year: "2026",
         url: "#",
-        colorClass: "",
+        colorClass: "color-purple",
+        themeClass: "theme-purple",
         notes: "",
         polaroid: {
             image: "",
             caption: "",
             stamp: "",
-            clipColor: "",
-            clipInner: "",
+            clipColor: "#5d0079",
+            clipInner: "#b100e7",
             clipRotate: "",
             clipWidth: "",
             clipHeight: ""
