@@ -139,6 +139,7 @@
     border: 0px solid #ff00d9;
 }
 
+/* Quadradinho de Prévia */
 .preview-geral { background: linear-gradient(135deg, #111 50%, #333 50%); border: 0px solid #ff00d9; }
 .preview-azul { background: linear-gradient(135deg, #0a192f 50%, #00ffcc 50%); border: 0px solid #ff00d9; }
 .preview-vermelho { background: linear-gradient(135deg, #1a050d 50%, #ff0055 50%); border: 0px solid #ff00d9; }
@@ -158,6 +159,7 @@
     border: 0px solid #ff00d9;
 }
 
+/* Bolinha de Prévia */
 .preview-geral .status-dot { background-color: #888; border: 0px solid #ff00d9; }
 .preview-azul .status-dot { background-color: #00ffcc; border: 0px solid #ff00d9; }
 .preview-vermelho .status-dot {background-color: #ff0055; border: 0px solid #ff00d9; }

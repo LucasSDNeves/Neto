@@ -105,14 +105,6 @@
 
     /* #endregion */
 
-    /* #region Tema_Roxo */
-    body[data-theme="roxo"] {
-        --accent: #330072;
-
-        --bg-image: url('/Home_Page/Page_Started/Img/TonyStark.jpg');
-    }
-
-    /* #endregion */
 }
 
 /* #endregion*/
